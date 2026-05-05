@@ -25,6 +25,5 @@ jobs:
       - name: Run tests
         env:
           APP_ENV: test
-          # No OPENAI_API_KEY — tests must mock the LLM client.
-          # If your tests require it, your tests are wrong.
+          # No OPENAI_API_KEY - tests must mock the LLM client.
         run: pytest tests/ -v
