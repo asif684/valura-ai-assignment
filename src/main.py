@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 
 from src.classifier import classify
-from src.safety import check
+from src.saftey import check
 from src.agents.portfolio_health import run as portfolio_run
 
 

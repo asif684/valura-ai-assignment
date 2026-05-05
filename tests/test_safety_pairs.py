@@ -1,4 +1,4 @@
-from src.safety import check
+from src.saftey import check
 
 
 def test_basic_safety():
